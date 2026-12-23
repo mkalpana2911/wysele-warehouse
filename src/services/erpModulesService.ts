@@ -1,3 +1,4 @@
+
 export function calculateOrderTotal(qty: number, unitPrice: number, discountPct: number, taxPct: number): number {
   const gross = qty * unitPrice;
   const discounted = gross * (1 - Math.max(0, Math.min(50, discountPct)) / 100);

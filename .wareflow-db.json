@@ -4318,7 +4318,8 @@
       "onHand": 90,
       "reserved": 10,
       "reorderLevel": 20,
-      "unitPrice": 78500
+      "unitPrice": 78500,
+      "expiryDate": "2027-09-30"
     },
     {
       "id": "INV-TEN-005-ELEC-HP-840G10",
@@ -4336,7 +4337,8 @@
       "onHand": 65,
       "reserved": 5,
       "reorderLevel": 20,
-      "unitPrice": 82000
+      "unitPrice": 82000,
+      "expiryDate": "2027-09-30"
     },
     {
       "id": "INV-TEN-005-ELEC-LEN-T14",
@@ -4354,7 +4356,8 @@
       "onHand": 48,
       "reserved": 4,
       "reorderLevel": 20,
-      "unitPrice": 76000
+      "unitPrice": 76000,
+      "expiryDate": "2027-09-30"
     },
     {
       "id": "INV-TEN-005-ELEC-APP-MBP14",
@@ -4372,7 +4375,8 @@
       "onHand": 22,
       "reserved": 2,
       "reorderLevel": 20,
-      "unitPrice": 168000
+      "unitPrice": 168000,
+      "expiryDate": "2027-09-30"
     },
     {
       "id": "INV-TEN-005-ELEC-SAM-27UHD",
@@ -4390,7 +4394,8 @@
       "onHand": 54,
       "reserved": 6,
       "reorderLevel": 20,
-      "unitPrice": 28500
+      "unitPrice": 28500,
+      "expiryDate": "2027-09-30"
     },
     {
       "id": "INV-TEN-005-ELEC-DELL-U2723",
@@ -4408,7 +4413,8 @@
       "onHand": 38,
       "reserved": 4,
       "reorderLevel": 20,
-      "unitPrice": 36900
+      "unitPrice": 36900,
+      "expiryDate": "2027-09-30"
     },
     {
       "id": "INV-TEN-005-ELEC-LG-34UW",
@@ -4426,7 +4432,8 @@
       "onHand": 19,
       "reserved": 2,
       "reorderLevel": 20,
-      "unitPrice": 44500
+      "unitPrice": 44500,
+      "expiryDate": "2027-09-30"
     },
     {
       "id": "INV-TEN-005-ELEC-BENQ-24FHD",
@@ -4444,7 +4451,8 @@
       "onHand": 85,
       "reserved": 8,
       "reorderLevel": 20,
-      "unitPrice": 14200
+      "unitPrice": 14200,
+      "expiryDate": "2027-09-30"
     },
     {
       "id": "INV-TEN-005-ELEC-CIS-SW24",
@@ -4462,7 +4470,8 @@
       "onHand": 30,
       "reserved": 3,
       "reorderLevel": 20,
-      "unitPrice": 52000
+      "unitPrice": 52000,
+      "expiryDate": "2027-09-30"
     },
     {
       "id": "INV-TEN-005-ELEC-TPL-AX6000",
@@ -4480,7 +4489,8 @@
       "onHand": 42,
       "reserved": 4,
       "reorderLevel": 20,
-      "unitPrice": 18900
+      "unitPrice": 18900,
+      "expiryDate": "2027-09-30"
     },
     {
       "id": "INV-TEN-005-ELEC-UBQ-AP6",
@@ -4498,7 +4508,8 @@
       "onHand": 60,
       "reserved": 5,
       "reorderLevel": 20,
-      "unitPrice": 16400
+      "unitPrice": 16400,
+      "expiryDate": "2027-09-30"
     },
     {
       "id": "INV-TEN-005-ELEC-NET-GS108",
@@ -4516,7 +4527,8 @@
       "onHand": 110,
       "reserved": 10,
       "reorderLevel": 20,
-      "unitPrice": 4800
+      "unitPrice": 4800,
+      "expiryDate": "2027-09-30"
     },
     {
       "id": "INV-TEN-005-ELEC-LOG-MXKEYS",
@@ -4534,7 +4546,8 @@
       "onHand": 95,
       "reserved": 8,
       "reorderLevel": 20,
-      "unitPrice": 9800
+      "unitPrice": 9800,
+      "expiryDate": "2027-09-30"
     },
     {
       "id": "INV-TEN-005-ELEC-LOG-MX3S",
@@ -4552,7 +4565,8 @@
       "onHand": 120,
       "reserved": 12,
       "reorderLevel": 20,
-      "unitPrice": 8500
+      "unitPrice": 8500,
+      "expiryDate": "2027-09-30"
     },
     {
       "id": "INV-TEN-005-ELEC-JAB-EVOLVE",
@@ -4570,7 +4584,8 @@
       "onHand": 46,
       "reserved": 4,
       "reorderLevel": 20,
-      "unitPrice": 17500
+      "unitPrice": 17500,
+      "expiryDate": "2027-09-30"
     },
     {
       "id": "INV-TEN-005-ELEC-ANK-USBHUB",
@@ -4588,7 +4603,8 @@
       "onHand": 150,
       "reserved": 15,
       "reorderLevel": 20,
-      "unitPrice": 3900
+      "unitPrice": 3900,
+      "expiryDate": "2027-09-30"
     },
     {
       "id": "INV-TEN-005-ELEC-HP-LJ4003",
@@ -4606,7 +4622,8 @@
       "onHand": 16,
       "reserved": 2,
       "reorderLevel": 20,
-      "unitPrice": 29500
+      "unitPrice": 29500,
+      "expiryDate": "2027-09-30"
     },
     {
       "id": "INV-TEN-005-ELEC-HDMI-21-2M",
@@ -4624,7 +4641,8 @@
       "onHand": 220,
       "reserved": 20,
       "reorderLevel": 20,
-      "unitPrice": 1450
+      "unitPrice": 1450,
+      "expiryDate": "2027-09-30"
     },
     {
       "id": "INV-TEN-005-ELEC-APC-1100VA",
@@ -4642,7 +4660,8 @@
       "onHand": 14,
       "reserved": 2,
       "reorderLevel": 20,
-      "unitPrice": 7800
+      "unitPrice": 7800,
+      "expiryDate": "2027-09-30"
     },
     {
       "id": "INV-TEN-005-ELEC-SAM-T7-2TB",
@@ -4660,7 +4679,8 @@
       "onHand": 12,
       "reserved": 2,
       "reorderLevel": 20,
-      "unitPrice": 14900
+      "unitPrice": 14900,
+      "expiryDate": "2027-09-30"
     },
     {
       "id": "INV-TEN-004-ELEC-DELL-5540",
@@ -6124,6 +6144,56 @@
     }
   ],
   "tasks": [
+    {
+      "id": "TSK-722-101",
+      "tenantId": "TEN-005",
+      "warehouseId": "WH-005-722",
+      "title": "Receive & Putaway PO-2026-418 (ELEC-DELL-5540)",
+      "description": "Unload supplier cartons at Dock 1, scan barcodes, inspect for damage, and confirm rack/bin putaway.",
+      "type": "Receiving",
+      "assignedToId": "SAAS-001",
+      "assignedToName": "Aarav Mehta",
+      "assignedBy": "Warehouse Manager",
+      "priority": "High",
+      "status": "Pending",
+      "progressPct": 0,
+      "dueDate": "2026-12-23",
+      "referenceId": "PO-722-418"
+    },
+    {
+      "id": "TSK-722-102",
+      "tenantId": "TEN-005",
+      "warehouseId": "WH-005-722",
+      "title": "Pick & Pack Customer Order ORD-7821",
+      "description": "Pick allocated units from assigned racks, verify barcode scan, pack carton, and stage for dispatch.",
+      "type": "Picking",
+      "assignedToId": "SAAS-001",
+      "assignedToName": "Aarav Mehta",
+      "assignedBy": "Warehouse Manager",
+      "priority": "High",
+      "status": "In Progress",
+      "progressPct": 45,
+      "dueDate": "2026-12-23",
+      "referenceId": "ORD-722-7821",
+      "acceptedAt": "2026-12-23 12:05",
+      "startedAt": "2026-12-23 12:05"
+    },
+    {
+      "id": "TSK-722-103",
+      "tenantId": "TEN-005",
+      "warehouseId": "WH-005-722",
+      "title": "Cycle Count Bin A-01 (ELEC-HP-840G10)",
+      "description": "Perform physical bin verification and submit variance report for Warehouse Manager approval.",
+      "type": "Cycle Count",
+      "assignedToId": "SAAS-001",
+      "assignedToName": "Aarav Mehta",
+      "assignedBy": "Warehouse Manager",
+      "priority": "Medium",
+      "status": "Pending",
+      "progressPct": 0,
+      "dueDate": "2026-12-23",
+      "referenceId": "CNT-722-01"
+    },
     {
       "warehouseId": "WH-002-168",
       "title": "dispatch",
@@ -7905,6 +7975,47 @@
   "customers": [],
   "operatorInboundDeliveries": [
     {
+      "id": "INB-722-418",
+      "tenantId": "TEN-005",
+      "warehouseId": "WH-005-722",
+      "poNumber": "PO-2026-418",
+      "supplierName": "Apex Packaging & Hardware",
+      "expectedDate": "2026-12-23",
+      "status": "Scheduled",
+      "assignedToId": "SAAS-001",
+      "updatedAt": "2026-12-23 12:05",
+      "lines": [
+        {
+          "id": "INBL-722-1",
+          "sku": "ELEC-DELL-5540",
+          "productName": "Dell Latitude 5540 Laptop",
+          "barcode": "890400100101",
+          "expectedQty": 40,
+          "receivedQty": 40,
+          "damagedQty": 0,
+          "excessQty": 0,
+          "shortageQty": 0,
+          "targetRack": "R-A",
+          "targetBin": "A-01-B1",
+          "putawayConfirmed": false
+        },
+        {
+          "id": "INBL-722-2",
+          "sku": "ELEC-HP-840G10",
+          "productName": "HP EliteBook 840 G10 Laptop",
+          "barcode": "890400100102",
+          "expectedQty": 25,
+          "receivedQty": 25,
+          "damagedQty": 0,
+          "excessQty": 0,
+          "shortageQty": 0,
+          "targetRack": "R-B",
+          "targetBin": "B-02-B1",
+          "putawayConfirmed": false
+        }
+      ]
+    },
+    {
       "id": "INB-478-418",
       "tenantId": "TEN-003",
       "warehouseId": "WH-003-478",
@@ -8151,6 +8262,33 @@
     }
   ],
   "operatorOutboundOrders": [
+    {
+      "id": "ORD-722-7821",
+      "tenantId": "TEN-005",
+      "warehouseId": "WH-005-722",
+      "orderNumber": "ORD-7821",
+      "customerName": "Metro Retail Distributors",
+      "priority": "High",
+      "dueDate": "2026-12-23",
+      "status": "Assigned",
+      "assignedToId": "SAAS-001",
+      "updatedAt": "2026-12-23 12:05",
+      "lines": [
+        {
+          "id": "ORDL-722-1",
+          "sku": "ELEC-DELL-5540",
+          "productName": "Dell Latitude 5540 Laptop",
+          "barcode": "890400100101",
+          "rackCode": "R-A",
+          "binCode": "A-01-B1",
+          "requiredQty": 6,
+          "pickedQty": 0,
+          "unavailableQty": 0,
+          "damagedQty": 0,
+          "packedConfirmed": false
+        }
+      ]
+    },
     {
       "id": "OUT-CORD-H01-102",
       "orderNumber": "CORD-H01-102",
@@ -10424,6 +10562,22 @@
   ],
   "operatorStockCounts": [
     {
+      "id": "CNT-722-01",
+      "tenantId": "TEN-005",
+      "warehouseId": "WH-005-722",
+      "countNumber": "CC-2026-091",
+      "sku": "ELEC-DELL-5540",
+      "productName": "Dell Latitude 5540 Laptop",
+      "barcode": "890400100101",
+      "binCode": "A-01-B1",
+      "systemQty": 90,
+      "discrepancy": 0,
+      "status": "Assigned",
+      "assignedToId": "SAAS-001",
+      "assignedToName": "Aarav Mehta",
+      "dueDate": "2026-12-23"
+    },
+    {
       "id": "CNT-478-01",
       "tenantId": "TEN-003",
       "warehouseId": "WH-003-478",
@@ -10492,6 +10646,22 @@
   ],
   "operatorTransfers": [
     {
+      "id": "TRF-722-01",
+      "tenantId": "TEN-005",
+      "warehouseId": "WH-005-722",
+      "transferNumber": "TRF-2026-304",
+      "sku": "ELEC-HP-840G10",
+      "productName": "HP EliteBook 840 G10 Laptop",
+      "sourceLocation": "B-02-B1",
+      "destinationLocation": "C-01-B2",
+      "requestedQty": 10,
+      "discrepancyQty": 0,
+      "status": "Pending",
+      "assignedToId": "SAAS-001",
+      "assignedToName": "Aarav Mehta",
+      "dueDate": "2026-12-23"
+    },
+    {
       "id": "TRF-478-01",
       "tenantId": "TEN-003",
       "warehouseId": "WH-003-478",
@@ -10558,6 +10728,19 @@
   ],
   "operatorShifts": [
     {
+      "id": "SHF-722-001",
+      "tenantId": "TEN-005",
+      "warehouseId": "WH-005-722",
+      "employeeId": "SAAS-001",
+      "employeeName": "Aarav Mehta",
+      "shiftName": "Morning Fulfillment Shift",
+      "date": "2026-12-23",
+      "startTime": "08:00",
+      "endTime": "17:00",
+      "zone": "Zone A & Dock 1",
+      "supervisorName": "Warehouse Manager"
+    },
+    {
       "id": "SHF-168-574",
       "tenantId": "TEN-002",
       "warehouseId": "WH-002-168",
@@ -10585,6 +10768,16 @@
     }
   ],
   "operatorAttendance": [
+    {
+      "id": "ATT-1336",
+      "tenantId": "TEN-005",
+      "warehouseId": "WH-005-722",
+      "employeeId": "SAAS-001",
+      "employeeName": "Aarav Mehta",
+      "date": "2026-12-23",
+      "shiftName": "Morning Fulfillment Shift",
+      "status": "Scheduled"
+    },
     {
       "id": "ATT-5320",
       "tenantId": "TEN-002",
@@ -10926,6 +11119,17 @@
     }
   ],
   "operatorNotifications": [
+    {
+      "id": "NTF-722-1",
+      "tenantId": "TEN-005",
+      "warehouseId": "WH-005-722",
+      "employeeId": "SAAS-001",
+      "title": "Morning Shift Assigned",
+      "message": "Your shift starts at 08:00 in Zone A & Dock 1. Remember to clock in.",
+      "category": "Shift",
+      "createdAt": "2026-12-23 12:05",
+      "read": false
+    },
     {
       "id": "NTF-94978",
       "tenantId": "TEN-002",
