@@ -1,0 +1,57 @@
+# Dependencies
+node_modules/
+
+# Build files
+dist/
+build/
+.next/
+out/
+
+# Cache files
+.cache/
+.vite/
+.expo/
+.expo-shared/
+.metro-cache/
+.turbo/
+.swc/
+.vitest/
+.parcel-cache/
+.rollup.cache/
+.eslintcache
+.stylelintcache
+.prettiercache
+*.tsbuildinfo
+*.db-shm
+*.db-wal
+*.db-journal
+coverage/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak

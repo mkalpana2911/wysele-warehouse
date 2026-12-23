@@ -1,0 +1,235 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Tenant {
+  id            String   @id
+  businessName  String
+  ownerName     String
+  ownerEmail    String   @unique
+  ownerPhone    String
+  country       String   @default("India")
+  plan          String   @default("Starter")
+  monthlyPrice  Int      @default(4999)
+  status        String   @default("Pending Approval")
+  approvalStatus String?
+  paymentStatus String   @default("Pending")
+  registeredAt  String
+  renewalDate   String
+  contractYears Int?
+  registrationNumber String?
+  businessAddress String?
+  statusReason  String?
+  reviewedBy    String?
+  reviewedAt    String?
+  approvedAt    String?
+  registrationEmailStatus String?
+  adminNotificationStatus String?
+  decisionEmailStatus String?
+  createdAt     DateTime @default(now())
+
+  warehouses TenantWarehouse[]
+  roles      TenantRole[]
+  employees  TenantEmployee[]
+  inventory  TenantInventory[]
+  tasks      TenantTask[]
+  audits     TenantAuditLog[]
+}
+
+model TenantWarehouse {
+  id                 String   @id
+  tenantId           String
+  code               String
+  name               String
+  city               String
+  state              String
+  address            String
+  zonesCount         Int      @default(4)
+  productCount       Int      @default(0)
+  employeeCount      Int      @default(1)
+  totalUnits         Int      @default(0)
+  reservedUnits      Int      @default(0)
+  lowStockCount      Int      @default(0)
+  pendingOrdersCount Int      @default(0)
+  capacityUnits      Int      @default(5000)
+  status             String   @default("Active")
+
+  tenant    Tenant            @relation(fields: [tenantId], references: [id], onDelete: Cascade)
+  inventory TenantInventory[]
+  tasks     TenantTask[]
+
+  @@index([tenantId])
+}
+
+model TenantRole {
+  id          String  @id
+  tenantId    String
+  name        String
+  description String
+  isSystem    Boolean @default(false)
+  permissions Json
+
+  tenant    Tenant           @relation(fields: [tenantId], references: [id], onDelete: Cascade)
+  employees TenantEmployee[]
+
+  @@index([tenantId])
+}
+
+model TenantEmployee {
+  id                   String   @id
+  tenantId             String
+  fullName             String
+  email                String   @unique
+  phone                String
+  roleId               String
+  roleName             String
+  passwordHash         String?
+  assignedWarehouseIds Json
+  allWarehouses        Boolean  @default(false)
+  status               String   @default("Active")
+  designation          String?
+  joiningDate          String?
+  invitationStatus     String?
+  inviteTokenHash      String?
+  inviteExpiresAt      String?
+  invitedAt            String?
+  emailDeliveryStatus  String?
+  emailSentAt          String?
+  emailDeliveryError   String?
+  activatedAt          String?
+  lastLogin            String   @default("Never")
+  createdAt            String
+
+  tenant Tenant     @relation(fields: [tenantId], references: [id], onDelete: Cascade)
+  role   TenantRole @relation(fields: [roleId], references: [id])
+
+  @@index([tenantId])
+}
+
+model TenantInventory {
+  id           String @id
+  tenantId     String
+  warehouseId  String
+  sku          String
+  name         String
+  category     String
+  location     String
+  onHand       Int    @default(0)
+  reserved     Int    @default(0)
+  reorderLevel Int    @default(25)
+  unitPrice    Int    @default(0)
+
+  tenant    Tenant          @relation(fields: [tenantId], references: [id], onDelete: Cascade)
+  warehouse TenantWarehouse @relation(fields: [warehouseId], references: [id], onDelete: Cascade)
+
+  @@index([tenantId])
+  @@index([warehouseId])
+}
+
+model TenantTask {
+  id             String @id
+  tenantId       String
+  warehouseId    String
+  title          String
+  type           String
+  assignedToId   String
+  assignedToName String
+  priority       String @default("Medium")
+  status         String @default("Pending")
+  dueDate        String
+
+  tenant    Tenant          @relation(fields: [tenantId], references: [id], onDelete: Cascade)
+  warehouse TenantWarehouse @relation(fields: [warehouseId], references: [id], onDelete: Cascade)
+
+  @@index([tenantId])
+}
+
+model TenantAuditLog {
+  id        String  @id
+  tenantId  String
+  timestamp String
+  actorName String
+  actorRole String
+  action    String
+  module    String
+  details   String
+  reason    String?
+
+  tenant Tenant @relation(fields: [tenantId], references: [id], onDelete: Cascade)
+
+  @@index([tenantId])
+}
+
+model SupportTicket {
+  id           String  @id
+  tenantId     String
+  businessName String
+  subject      String
+  priority     String  @default("Medium")
+  status       String  @default("Open")
+  createdAt    String
+  message      String
+  reply        String?
+}
+
+model SystemAnnouncement {
+  id        String @id
+  title     String
+  audience  String @default("All Owners")
+  message   String
+  createdAt String
+}
+
+model CustomerAccount {
+  id          String  @id
+  fullName    String
+  email       String  @unique
+  phone       String
+  companyName String?
+  city        String?
+  passwordHash String
+  status      String  @default("Active")
+  createdAt   String
+  lastLogin   String?
+}
+
+model ErpSupplier {
+  id                 String  @id
+  tenantId           String?
+  name               String
+  contactPerson      String
+  email              String
+  phone              String
+  category           String
+  city               String
+  status             String  @default("Active")
+  onTimeRate         Int     @default(95)
+  qualityRating      Float   @default(4.5)
+  outstandingPayable Int     @default(0)
+  notes              Json
+}
+
+model TenantWorkspaceDocument {
+  id        String   @id
+  tenantId  String
+  namespace String
+  payload   Json
+  updatedAt DateTime @updatedAt
+
+  @@unique([tenantId, namespace])
+  @@index([tenantId])
+}
+
+model SaasPlatformConfig {
+  id        String   @id
+  plans     Json
+  payments  Json
+  roles     Json
+  settings  Json
+  updatedAt DateTime @updatedAt
+}
