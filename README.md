@@ -185,7 +185,7 @@ Defined in `server/db/database.ts` and `server/db/migrations/001_init.sql` (used
 ## 10. Project Folder Structure
 
 ```text
-supplychain/
+wysele-warehouse/
 ├── prisma/
 │   └── schema.prisma                # PostgreSQL Prisma models for SaaS entities
 ├── public/                          # Static images, product icons, SVG patterns, hero video
@@ -238,8 +238,8 @@ supplychain/
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/mkalpana2911/WareHouse29.git
-cd WareHouse29
+git clone https://github.com/mkalpana2911/wysele-warehouse.git
+cd wysele-warehouse
 ```
 
 ### 2. Install Dependencies
@@ -285,7 +285,7 @@ npm start            # Start production Next.js server on port 3000
 
 ## 12. Environment Configuration
 
-Reference `.env.example` and environment lookups in source files (never commit `.env` or real secrets):
+Reference [`.env.example`](.env.example) (which defines the 12 core template variables below) and additional optional/runtime environment lookups across source files (never commit `.env` or real secrets):
 
 | Variable | Purpose |
 | :--- | :--- |
@@ -340,9 +340,9 @@ Handled by `server/app.ts`:
 - `POST /api/auth/login`, `GET /api/auth/me` — Express operational authentication.
 - `GET /api/events/stream` — Server-Sent Events (SSE) real-time operational stream.
 - `GET /api/warehouses`, `GET /api/skus`, `GET /api/inventory`, `GET /api/inventory/movements`, `POST /api/inventory/adjust`, `GET /api/inventory/replay` — Inventory balances, ledger movements, and movement replay verification.
-- `GET / POST /api/orders`, `POST /api/orders/:id/cancel-remainder`, `GET /api/reservations` — All-or-nothing stock reservation orders and cancellations.
+- `GET / POST /api/orders`, `POST /api/orders/:id/cancel`, `GET /api/reservations` — All-or-nothing stock reservation orders and unshipped remainder cancellations.
 - `GET / POST /api/shipments`, `GET / POST /api/warehouse-events` — Dispatch management and HMAC-signed warehouse webhook ingestion.
-- `GET / POST /api/reconciliations`, `POST /api/reconciliations/:id/decision` — Physical vs. ledger discrepancy submission and manager approval.
+- `GET / POST /api/reconciliations`, `POST /api/reconciliations/:id/review` — Physical vs. ledger discrepancy submission and manager approval.
 - `GET /api/audit-entries`, `GET /api/outbox`, and `POST /api/admin/*` — Outbox inspection, deterministic clock/fault controls, worker tick, and reset endpoints.
 
 ---

@@ -2,8 +2,8 @@
 
 ## 1. Automated Acceptance Matrix (`npm test`)
 
-Command: `npm test` (`vitest run`, `tests/acceptance.test.ts`, in-memory SQLite with migrations + deterministic seed).
-Result: **12 passed (12)** in `16.92s`.
+Command: `npm test` (`vitest run`, `tests/acceptance.test.ts`, running the separate **Express 5 + in-memory Node.js SQLite (`node:sqlite`)** operational service with migrations + deterministic seed).
+Latest Verified Result: **12 passed (12)** in `tests/acceptance.test.ts` (`Duration: 15.32s`).
 
 | ID | Scenario | Expected Result | Status |
 | :--- | :--- | :--- | :--- |
@@ -20,9 +20,13 @@ Result: **12 passed (12)** in `16.92s`.
 | `INV-11` | Invalid signature on warehouse event | 401 Rejected; no stock change | PASS |
 | `INV-12` | Replay all committed stock movements | Rebuilt balances equal stored balances | PASS |
 
-## 2. Local Load Test (`npm run loadtest`)
+Additional Quality Checks Verified:
+- `npm run lint` (`oxlint src server`): exited `0` (`0` errors, `28` warnings across `360` files).
+- `npx tsc --noEmit`: exited `0` (`0` errors).
 
-Command: `npm run loadtest` (`tsx server/scripts/loadtest.ts`, 50 concurrent clients, 1,000 mixed requests: 25% `GET /api/inventory`, 25% `GET /api/orders`, 50% `POST /api/orders`).
+## 2. Historical Load Test Benchmark (`server/scripts/loadtest.ts`)
+
+Command: `npx tsx server/scripts/loadtest.ts` (50 concurrent clients, 1,000 mixed requests against the Express 5 operational service: 25% `GET /api/inventory`, 25% `GET /api/orders`, 50% `POST /api/orders`; not defined as a `package.json` npm script).
 
 - **Total Requests**: `1,000`
 - **Concurrency**: `50`
@@ -34,6 +38,7 @@ Command: `npm run loadtest` (`tsx server/scripts/loadtest.ts`, 50 concurrent cli
 - **Ledger Replay Consistent**: `true`
 - **Negative Balance Violations**: `0`
 
-## 3. Known Limitations
-- **Single-node SQLite**: `node:sqlite` serializes writes within one Node process; multi-instance horizontal scaling would require migrating `server/db/database.ts` to PostgreSQL with `SELECT ... FOR UPDATE`.
-- **Frontend Offline Fallback**: If the backend server (`npm run dev:server`) is not running, the React UI falls back to local mock state so static previews remain usable; full ACID concurrency and server-side RBAC require `npm run dev:server`.
+## 3. Architecture Scope & Known Limitations
+- **Dual Persistence Scope**: Primary SaaS modules (Next.js 16 + React 19 + TypeScript frontend and Next.js Route Handlers) persist to **Prisma ORM + PostgreSQL** (`prisma/schema.prisma`) with **`.wareflow-db.json`** (`src/lib/saasRepository.ts`) as secondary local JSON fallback. The **Express 5 + Node.js SQLite (`node:sqlite` WAL)** engine tested above is a separate operational/SSE & acceptance-test database.
+- **Single-node Operational SQLite**: For the Express operational service (`server/db/database.ts`), `node:sqlite` serializes writes within one Node process; multi-instance scaling of the operational service would require migrating `server/db/database.ts` to PostgreSQL with `SELECT ... FOR UPDATE`.
+- **Service Availability Fallback**: When the Express operational backend (`npm run dev:server`) is not running, the Next.js React client renders fallback operational state while Next.js SaaS Route Handlers (`/api/saas/*`) continue serving SaaS workflows via PostgreSQL / `.wareflow-db.json`.
